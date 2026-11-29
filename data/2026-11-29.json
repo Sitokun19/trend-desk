@@ -1,0 +1,233 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:45:46Z",
+  "note": "Rivalry chaos, a farewell to a Beach Boy and the parade that waited out a storm lead today; tech & gaming was thin (no fresh tech story with a real clip), so the AI-fake angle is folded into the parade segment.",
+  "segments": [
+    {
+      "title": "45-0 and Three Scuffles: The Game Gets Ugly in Columbus",
+      "category": "Pop culture",
+      "why_trending": "Ohio State shut out Michigan 45-0 at Ohio Stadium on Saturday, and the teams had to be separated three times: in pregame warmups, on the opening kickoff and late in the first half. Yahoo Sports, SI, Bleacher Report and others all covered it.",
+      "talking_points": [
+        "The shoving started about an hour before kickoff, in the end zone during warmups with players still in warmup gear. Per SI, nobody appeared hurt.",
+        "On the opening kickoff, Michigan's Nico Andrighetto hit Ohio State's Devin McCuin after a fair catch and drew a 15-yard flag. Ohio State then scored on its opening drive, with an 18-yard catch and a 1-yard TD by Bo Jackson.",
+        "Michigan's bench cleared late in the first half after Troy Bowles tackled Jackson out of bounds. Fox's Mike Pereira said officials gave every player an unsportsmanlike conduct penalty, so one more would mean ejection.",
+        "Context: Ryan Day came in 2-4 against Michigan and has now beaten them twice in a row. Ohio State entered 7-4 after a 31-28 loss at Nebraska ended its CFP hopes, and Michigan entered 6-5 in Kyle Whittingham's first season. Per Bleacher Report, it was the first time since 1959 the teams came in with at least nine combined losses. The 2024 game in Columbus ended in a postgame flag-planting fight and $100,000 Big Ten fines for both schools."
+      ],
+      "host_questions": [
+        "Does a blanket unsportsmanlike penalty on every player calm things down, or does it just make the second half a game of chicken?",
+        "When neither team has a playoff spot on the line, is the rivalry more intense or less?",
+        "Does beating Michigan twice in a row fix Ryan Day's record in this game, or does Michigan's run of four wins in the previous five meetings still define it?"
+      ],
+      "angle": "Debate: is pregame shoving part of what makes The Game special, or has the rivalry crossed from intense to out of control two years after the flag-planting fines?",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/BNKonFOX/status/2126709310373724405",
+          "title": "Big Noon Kickoff: more of the pregame scrum",
+          "creator": "@BNKonFOX",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/247Sports/status/2126727425015021867",
+          "title": "Tempers flare on the opening kickoff",
+          "creator": "@247Sports",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/AdamKing10TV/status/2126707835723510106",
+          "title": "Fan video of the warmup shoving match",
+          "creator": "@AdamKing10TV",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Remembering Mike Love, the Voice of 'California Girls'",
+      "category": "News",
+      "why_trending": "Beach Boys co-founder and frontman Mike Love died Saturday at 85. Tributes followed from John Stamos, Carnie Wilson and others, as reported by Us Weekly, NME, Billboard and Yahoo.",
+      "talking_points": [
+        "Love co-founded the Beach Boys, fronted the band and sang lead on 'California Girls'. Our sources give no cause of death.",
+        "On Saturday, John Stamos posted an unfinished portrait of Love on Instagram and wrote: \"Tonight, I'll cry myself to sleep.\"",
+        "The two go back a long way. Stamos first played with the Beach Boys at a July 1985 concert in Washington, D.C., and Love officiated Stamos's 2018 wedding to Caitlin McHugh.",
+        "Love outlived bandmates Dennis, Carl and Brian Wilson, who was his cousin. NME's headline quotes the tribute line \"The deeper the joy, the deeper the sorrow.\""
+      ],
+      "host_questions": [
+        "What's your first Beach Boys memory, and was 'California Girls' part of it?",
+        "What does it say about a band when a TV star like John Stamos ends up a real part of its story for decades?",
+        "How do you think the Beach Boys' sound will be remembered now that the founding members are gone?"
+      ],
+      "angle": "A respectful tribute segment. Keep it on the music and the friendships, and don't speculate.",
+      "clips": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/p/DgT9-fvh81X/",
+          "title": "John Stamos shares an unfinished portrait of Mike Love",
+          "creator": "John Stamos",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Two Days Late and Still Historic: The 100th Macy's Parade (Plus a Balloon That Never Existed)",
+      "category": "News",
+      "why_trending": "A storm pushed the 100th Macy's Thanksgiving Day Parade from Thursday to Saturday, the first weather postponement in its history. Meanwhile, AI-generated fake parade videos spread on social media.",
+      "talking_points": [
+        "On Thursday, gusts hit 54 mph in Central Park and a record 2.18 inches of rain fell, per the NWS. The parade ran Saturday from 8:30 a.m. to noon ET on NBC and Peacock, in dry, cloudy weather.",
+        "RAYE opened with 'Joy', and Teddy Swims, Wyclef Jean, Baha Men, Megan Moroney and Anthony Ramos also performed. There were 100 balloons and inflatables, the most ever, including a new Snoopy as Joe Cool, Bluey, Hello Kitty and Buckaroo Bob the Minion. The Blue Hippo returned with patches honoring Fiona, the Cincinnati Zoo hippo who died earlier in November.",
+        "Bands had to scramble to stay. The Pride of Pearland band raised $350,000 to extend its stay, and a Hawaii band raised over $500,000 in under 24 hours.",
+        "The AI twist: the X account of Meta's AI agent Muse posted a fake parade clip showing a balloon that did not exist, and it had more than 14,000 views by late morning (Yahoo News)."
+      ],
+      "host_questions": [
+        "If you were a band director, would you have raised half a million dollars in a day to stay for the parade, or gone home?",
+        "Would you have spotted the fake balloon in the Muse clip, and does it bother you that it came from a big tech company's AI account?",
+        "Which balloon was the real winner of the 100th parade: Joe Cool Snoopy, Bluey or the Blue Hippo honoring Fiona?"
+      ],
+      "angle": "Today's tech story lives here. A 100-year-old tradition finally gets its day, and AI fakes show up with balloons that never existed. When even a parade can be faked, what live footage can you trust?",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/TODAYshow/status/2126672773380558920",
+          "title": "RAYE opens the 100th parade",
+          "creator": "@TODAYshow",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/CBSNews/status/2126705768720126414",
+          "title": "The Blue Hippo returns, honoring Fiona",
+          "creator": "@CBSNews",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Muse/status/2126699149898969362",
+          "title": "AI-generated parade clip with a balloon that didn't exist",
+          "creator": "@Muse",
+          "views_note": "14K+ views by late morning (Yahoo News)"
+        }
+      ]
+    },
+    {
+      "title": "Over the Shoulder, Into the Mirror: The Carry Selfie Craze",
+      "category": "Funny / viral",
+      "why_trending": "In this TikTok format, one person carries a partner or friend over one shoulder while taking a mirror selfie to a rhythmic original sound from jikoolest. Virlo labels it 'Rising', up 52% on last week.",
+      "talking_points": [
+        "The rules are simple: every version keeps the shoulder carry and the audio and changes the couple, the outfits and the room.",
+        "It's growing. Per Virlo, 126 creators posted it in the last 7 days, up from 83 the week before.",
+        "Virlo scanned 655 videos with 201.9M total views, and the top video has 27.3M.",
+        "It was first seen September 18, so it's been building slowly for more than two months instead of blowing up overnight."
+      ],
+      "host_questions": [
+        "Is this a couples trend, a strength flex or a balance test?",
+        "Who should be doing the carrying, and does it matter?",
+        "Why does a trend this simple keep growing for two months when most die in a week?"
+      ],
+      "angle": "Fun debate: is the shoulder carry mirror selfie wholesome couple content or just a gym flex in disguise?",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@littlewifebiglife/video/7711463731380686110",
+          "title": "Shoulder carry mirror selfie",
+          "creator": "@littlewifebiglife",
+          "views_note": "~27.3M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@jentzenramirez/video/7711095728289910046",
+          "title": "Shoulder carry mirror selfie",
+          "creator": "@jentzenramirez",
+          "views_note": "~8.2M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@melaniee.2004/video/7711091834130418975",
+          "title": "Shoulder carry mirror selfie",
+          "creator": "@melaniee.2004",
+          "views_note": "~1.3M views (Virlo)"
+        }
+      ]
+    },
+    {
+      "title": "'We Felt the Mog Across the Gym'",
+      "category": "Funny / viral",
+      "why_trending": "This TikTok audio about feeling outclassed has spiked. Per Virlo, 135 creators used it in the last 7 days, up 6650%, about 10 days after it was first spotted.",
+      "talking_points": [
+        "A quick glossary: to 'mog' is slang for being outclassed or out-looked by someone.",
+        "The audio captures that feeling of being outclassed by someone else in the room.",
+        "Virlo labels it 'Fresh': it was first spotted about 10 days ago and is up 6650% in creators.",
+        "The top clips are already in the millions of views, with @tarayummy at about 6.5M."
+      ],
+      "host_questions": [
+        "Have you ever felt the mog from across a room? Gym, wedding, office party: where was it?",
+        "Is 'mog' going to last in everyday slang, or will it be gone by spring?",
+        "Is getting mogged embarrassing or motivating?"
+      ],
+      "angle": "Light segment: a quick slang lesson for anyone who's lost, then hosts share their own most-mogged moments.",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@tarayummy/video/7711849184252431630",
+          "title": "We felt the mog across the gym",
+          "creator": "@tarayummy",
+          "views_note": "~6.5M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@lilibellz/video/7710583745178340621",
+          "title": "We felt the mog across the gym",
+          "creator": "@lilibellz",
+          "views_note": "~1.8M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@hmyngn/video/7712182051109113121",
+          "title": "We felt the mog across the gym",
+          "creator": "@hmyngn",
+          "views_note": "~1.5M views (Virlo)"
+        }
+      ]
+    },
+    {
+      "title": "'Who's That?' The Soft Launch Goes Holiday",
+      "category": "Funny / viral",
+      "why_trending": "In this TikTok trend, people lip-sync to a 'Who's that?' audio to soft-launch a partner. Per Virlo, 177 creators used it in the last 7 days, and it peaked at 51 creators on Nov 26, Thanksgiving Day.",
+      "talking_points": [
+        "A 'soft launch' is a playful partial reveal of a partner, and this audio is built for exactly that.",
+        "Virlo first saw it November 1, and it ranks among the top trends of Nov 23–29.",
+        "It peaked on Nov 26, Thanksgiving Day, so plenty of people picked the holiday to reveal a partner.",
+        "The top clip from @asap.no.rocky1 is at about 2M views."
+      ],
+      "host_questions": [
+        "Soft launch or hard launch: which is the better way to introduce a new partner online?",
+        "Is Thanksgiving the riskiest or the best time to reveal a new relationship?",
+        "What's the most dramatic partner reveal you've ever seen, online or at a family dinner?"
+      ],
+      "angle": "Close the show with a debate: is soft-launching cute and low-pressure, or just hedging your bets?",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@asap.no.rocky1/video/7711444948775701774",
+          "title": "Who's That? soft launch",
+          "creator": "@asap.no.rocky1",
+          "views_note": "~2M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@amill6557/video/7711810199618653471",
+          "title": "Who's That? soft launch",
+          "creator": "@amill6557",
+          "views_note": "~1.1M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@wsugarw/video/7711233474018938125",
+          "title": "Who's That? soft launch",
+          "creator": "@wsugarw",
+          "views_note": "~683K views (Virlo)"
+        }
+      ]
+    }
+  ]
+}
