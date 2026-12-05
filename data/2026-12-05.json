@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T17:00:00Z",
+  "note": "Today's show: Geoff Keighley's mysterious SOUL teaser, the near-miss sound everyone is using, TikTok's 2026 recap, a press-tour double standard, and Amazon's giant open model. No hard-news trend with linkable clips qualified today, so the News slot is light.",
+  "segments": [
+    {
+      "title": "What Is SOUL? Geoff Keighley Promises Tech That Will 'Literally Change Your Future'",
+      "category": "Tech & gaming",
+      "why_trending": "On Dec 4, Game Awards host Geoff Keighley teased a 'new technology' called SOUL that will premiere live on stage next Thursday, and said it's not a game. With no details to go on, X got a trending topic page full of guesses and plenty of nervous replies.",
+      "talking_points": [
+        "Keighley's post: 'A rare opportunity and a new first for #TheGameAwards. Next Thursday, we're premiering a new technology live on our stage that will literally change your future.' The image shows a glowing, lens-like oval with the word SOUL on it.",
+        "He says it's a technology, not a game. The show is Thursday, Dec 10 at the Peacock Theater in Los Angeles (4:30 PM PT per Notebookcheck), and voting closes Dec 9.",
+        "None of the guesses are confirmed. The top-rated reply worried it's generative AI ('this better not be AI'), some users think the logo looks like Coinbase's and are guessing crypto, and others bring up Ken Levine's game Judas.",
+        "ScreenRant points out the timing: the games industry is already arguing about generative AI in games."
+      ],
+      "host_questions": [
+        "What's your best guess for SOUL, and what's the worst thing it could turn out to be?",
+        "Is 'literally change your future' hype we should believe, or the kind of promise that sets up a letdown?",
+        "Should The Game Awards stage be used to launch technology that isn't a game at all?"
+      ],
+      "angle": "Hype or dread? Have the hosts write down sealed predictions now and check them on the next show after Dec 10. Frame it as excitement for a big reveal against a fanbase that hears 'new technology' and assumes AI or crypto.",
+      "clips": [
+        {"platform": "X", "url": "https://x.com/geoffkeighley/status/2128946138162266128", "title": "Keighley's SOUL teaser post", "creator": "@geoffkeighley", "views_note": ""},
+        {"platform": "X", "url": "https://x.com/D_from_S4P/status/2128946752304603392", "title": "Reply to the SOUL teaser", "creator": "@D_from_S4P", "views_note": ""},
+        {"platform": "X", "url": "https://x.com/MckKirk/status/2128966421858124000", "title": "User flags the logo's resemblance to Coinbase", "creator": "@MckKirk", "views_note": ""}
+      ]
+    },
+    {
+      "title": "'Ahh Almost, Almost': How Jynxzi's Fortnite Fail Became the Sound of Every Near-Miss",
+      "category": "Funny / viral",
+      "why_trending": "On a Nov 6 stream, Jynxzi kept missing a rare Fortnite Pirate Shop Token, and his frustrated 'Ahh almost, almost' got clipped into a meme. Yahoo ran Know Your Meme's explainer on Dec 4, and TikTok now uses it as the go-to reaction sound for near-misses, real or exaggerated.",
+      "talking_points": [
+        "It started on TikTok as compilations of his failed attempts. A Nov 7 edit by @jynxzi_clipz.z got about 8.8M views and 1.2M likes in under a month, and a @slushy.bs compilation got about 4.7M views.",
+        "Then it moved beyond Fortnite and became a reaction sound. One chess near-miss video got about 2.5M views and 344,100 likes in about four days, and someone even put it on a Hatsune Miku illustration time-lapse.",
+        "Know Your Meme says the appeal is getting 'just close enough to taste' a win."
+      ],
+      "host_questions": [
+        "What's your personal 'ahh almost, almost' moment, the closest you've come to a win and still missed?",
+        "Why do near-misses make better memes than actual fails?",
+        "Which everyday situation is perfect for this sound and hasn't gotten it yet?"
+      ],
+      "angle": "Do a quick 'almost' confessional round: each host shares a real near-miss and the others decide if it earns the sound.",
+      "clips": [
+        {"platform": "TikTok", "url": "https://www.tiktok.com/@jynxzi_clipz.z/video/7705539805286796557", "title": "Jynxzi's 'Ahhh Almost Almost' Fortnite Clip", "creator": "@jynxzi_clipz.z", "views_note": ""},
+        {"platform": "TikTok", "url": "https://www.tiktok.com/@jynxzi_clipz.z/video/7707827949050891533", "title": "Ahh Almost Almost Fortnite Clips", "creator": "@jynxzi_clipz.z", "views_note": ""},
+        {"platform": "YouTube", "url": "https://www.youtube.com/shorts/IIVqsX1ONEk", "title": "Ahhh almost almost", "creator": "", "views_note": ""}
+      ]
+    },
+    {
+      "title": "A Rocket From a Plane Window: Inside TikTok's 'Year on TikTok' 2026",
+      "category": "Pop culture",
+      "why_trending": "TikTok released its 2026 'Year on TikTok' recap on Dec 4, and the most-liked US video was a passenger's view of NASA's Artemis II launch from an airplane window. The recap also lists the year's top songs and artists, and personal in-app recaps are coming later this month.",
+      "talking_points": [
+        "The top 3 most-liked US TikToks: #1 is Katie McCuistion's plane-window video of the Artemis II launch heading to space (22.8M likes), #2 is Alysa Liu's Olympic gold medal clip (14.6M likes), and #3 is Sam Olvera's visit to a Dallas Korean restaurant.",
+        "The top song worldwide and in the US was Ariana Grande's 'hate that i made you love me.' The global top 10 also includes Dave & Tems' 'Raindance,' Katy Perry's 'The One That Got Away,' Shakira & Burna Boy's 'Dai Dai,' Bruno Mars' 'Risk It All,' and Zara Larsson's 'Lush Life.'",
+        "The top global artists, in order: CORTIS, KATSEYE, Bad Bunny, Taylor Swift, Zara Larsson.",
+        "TikTok says 94% of global hits went viral on TikTok first, citing its Music Impact Report."
+      ],
+      "host_questions": [
+        "A space launch, an Olympic gold, and a restaurant visit: what does that top 3 say about what people actually wanted to see this year?",
+        "Do you buy TikTok's claim that 94% of hits went viral on TikTok first, and is that good or bad for music?",
+        "Before your personal recap arrives, what do you think yours is going to reveal about you?"
+      ],
+      "angle": "Pitch it as the internet's yearbook, then debate whether TikTok is now picking the year's hits instead of just reflecting them.",
+      "clips": [
+        {"platform": "TikTok", "url": "http://tiktok.com/@katiemccuistion/video/7623960213653032222", "title": "Artemis II launch seen from a plane window — 2026's most-liked US TikTok", "creator": "@katiemccuistion", "views_note": "22.8M likes (per Tubefilter)"},
+        {"platform": "TikTok", "url": "https://www.tiktok.com/@frigouscigous/video/7604690863469513998", "title": "Alysa Liu's Olympic gold moment — #2 most-liked", "creator": "@frigouscigous", "views_note": "14.6M likes (per Tubefilter)"},
+        {"platform": "TikTok", "url": "https://www.tiktok.com/@samspov_1/video/7598019796856327437", "title": "Sam Olvera at a Dallas Korean restaurant — #3 most-liked", "creator": "@samspov_1", "views_note": ""}
+      ]
+    },
+    {
+      "title": "'There's Literally No Winning as a Woman': The Sunrise on the Reaping Press-Tour Double Standard",
+      "category": "Pop culture",
+      "why_trending": "An X user put two comments from a Hunger Games: Sunrise on the Reaping cast interview side by side: one criticized Mckenna Grace for being too bubbly, the other criticized Whitney Peak for being too grumpy. Per BuzzFeed, the post was seen more than 1.9 million times.",
+      "talking_points": [
+        "Two unrelated comments under the same TikTok interview criticized the two actresses in opposite ways. One said Mckenna was 'too bubbly' and 'draining,' and the other said Whitney was 'grumpy' and 'unprofessional.'",
+        "@scemmas posted the two side by side with the caption 'there's literally no winning as a woman.'",
+        "Quote-tweets pointed out that their co-star Joseph Zada was praised for 'not being media trained,' while the women were criticized whichever way they came across.",
+        "This is all happening on the press tour for the top film of Thanksgiving weekend."
+      ],
+      "host_questions": [
+        "Why does the same behavior come across so differently depending on who's doing it?",
+        "Have press tours turned into a test that actors can't win, and is it harder for women?",
+        "Did you catch yourself judging celebrity interviews this way before seeing the side-by-side?"
+      ],
+      "angle": "Talk about the double standard, not the commenters. The screenshot works because it shows a pattern clearly, so stay on the pattern.",
+      "clips": [
+        {"platform": "X", "url": "https://x.com/scemmas/status/2127830046652154203", "title": "The side-by-side screenshot: 'there's literally no winning as a woman'", "creator": "@scemmas", "views_note": "1.9M+ views (per BuzzFeed)"}
+      ]
+    },
+    {
+      "title": "Amazon Goes Big and Open: Ergo, a 1.1-Trillion-Parameter Model You Can Download",
+      "category": "Tech & gaming",
+      "why_trending": "At AWS re:Invent on Dec 1, Amazon unveiled Ergo, its first in-house open-weight AI model. Headlines are leading with Amazon's claim that it beats GPT-5.5 by 18%, and Jeff Bezos promoted it on X.",
+      "talking_points": [
+        "The specs: a 1.1T-parameter mixture-of-experts model with 55B active per token and up to a 1M-token context. It's downloadable from Hugging Face under the 'Amazon Ergo Open-Weights License,' which allows commercial use subject to an acceptable use policy.",
+        "On Bedrock it costs $1 per million input tokens and $3 per million output tokens.",
+        "Amazon's own numbers: 65.4 on its internal AI software-engineering eval versus 55.3 for GPT-5.5, but behind Opus 5.5 (85.3) and GPT-6 Astra (80.8). Amazon says it ranks first among US-developed open-weights models on its reported coding benchmarks.",
+        "These benchmarks come from Amazon itself. CryptoBriefing notes that in some cases Ergo trails Moonshot AI's Kimi, and analysts see the launch as a push to win developers as Chinese open models gain ground."
+      ],
+      "host_questions": [
+        "Is 'beats GPT-5.5 by 18%' a fair headline when the same chart has it behind two other models?",
+        "Why would Amazon give away a model this big, and what does it get out of that?",
+        "Does it matter to regular people whether the best open models come from the US or from China?"
+      ],
+      "angle": "Read the headline against the full chart: Ergo looks strong among open models but isn't the top model overall, and all the numbers come from Amazon. Debate whether the real story is the benchmarks or the race between US and Chinese open models for developers.",
+      "clips": [
+        {"platform": "X", "url": "https://x.com/JeffBezos/status/2127828099622695164?ref_src=twsrc%5Etfw", "title": "Bezos introduces Ergo", "creator": "@JeffBezos", "views_note": ""}
+      ]
+    }
+  ]
+}
