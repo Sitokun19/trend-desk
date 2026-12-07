@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:43:39Z",
+  "note": "Today's show: Chris Hemsworth shielding a reporter from a barrier-jumper, OpenAI and Anthropic's joint statement on encryption weaknesses, Zendaya's Dune: Part Three dance break, Keighley's 'family and love' Game Awards hype trailer, Emma Watson's tearful tribute to Chris Columbus, and the Kung Fu Fighting bottle stack. The News slot is a single story today: the encryption findings.",
+  "segments": [
+    {
+      "title": "Two Seconds on the Gold Coast: Chris Hemsworth Shields a Reporter as a Gatecrasher Rushes In",
+      "category": "Pop culture",
+      "why_trending": "On Friday, Dec 4, a man jumped a barrier and rushed Chris Hemsworth mid-interview at an Avengers: Doomsday promo event on the Gold Coast, and Hemsworth pulled Network 10's Angela Bishop out of the way before security stepped in. It was the top pop-culture topic on Virlo's Dec 5 scan at 826K views per hour.",
+      "talking_points": [
+        "The setting: an Avengers: Doomsday promo event at Pacific Fair on the Gold Coast, Australia, with Hemsworth being interviewed by Network 10's Angela Bishop.",
+        "Hemsworth's first move was to pull Bishop out of the way; Kotaku says the whole thing was over in about two seconds as security stepped in.",
+        "Queensland Police said a 27-year-old man was arrested and charged with public nuisance and is due in Southport Magistrates Court on Jan 4, 2027. Outlets identify him as Johnson Wen, who grabbed Ariana Grande at the Singapore Wicked: For Good premiere and served nine days in jail.",
+        "The reactions were gracious: Bishop said 'he could not have been more lovely' (per ABC News), and Hemsworth said he thought it was a fan going in for a 'cuddle.'"
+      ],
+      "host_questions": [
+        "Hemsworth's instinct was to protect the reporter first. What does a moment like that tell you about someone?",
+        "With the same person reportedly involved in an incident at another premiere, what should events do differently to protect stars, press and fans?",
+        "Two seconds from barrier to security: was this a security failure or a security success?"
+      ],
+      "angle": "Keep the spotlight on the response, not the man who rushed in: Hemsworth's protective reflex, the fast security work, and Bishop's warm account. Then debate how promo events can stay close to fans without leaving talent and reporters exposed.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/big_business_/status/2128824049832763428?ref_src=twsrc%5Etfw",
+          "title": "Marvel security do not play around",
+          "creator": "@big_business_",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=jQJXkEg5cB4",
+          "title": "Chris Hemsworth ATTACKED by Notorious Gatecrasher at 'Avengers: Doomsday' Premiere in Australia",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "OpenAI and Anthropic Say Their AI Found Weaknesses in Internet Encryption",
+      "category": "News",
+      "why_trending": "On Saturday, Dec 5, OpenAI and Anthropic issued a joint statement saying their unreleased models independently found weaknesses in the mathematics underlying parts of internet encryption, the findings behind a recent NSA warning. It's been widely covered by outlets including TNW, Gizmodo and Silicon Republic, plus many YouTube explainers.",
+      "talking_points": [
+        "Both companies reported the flaws to the US government and say they will move their own systems to post-quantum encryption by mid-2027. The statement does not name the affected algorithms.",
+        "Per TNW, the flaws do not affect NIST's post-quantum standards and are 'not an immediate threat to the public.'",
+        "Security officials are taking it seriously: UK NCSC CTO Ollie Whitehouse said, 'There has been a discovery, and that discovery is new, and that discovery is valid,' while former NSA cybersecurity head Rob Joyce called it 'a strategic call to arms. It is not a tactical emergency.'",
+        "The ripple effects: Google said on Dec 3 that Chrome will stop trusting ECDSA P-256 CA keys from 15 March 2027, and Germany and Estonia are speeding up their own upgrades (Politico via TNW)."
+      ],
+      "host_questions": [
+        "'Call to arms, not an emergency': how should regular people think about a story like this?",
+        "Should AI companies say more about which algorithms are affected, or is keeping it vague the responsible call?",
+        "If AI models can find flaws like this, what does that change about how we test the systems everyone relies on?"
+      ],
+      "angle": "Keep it straight: explain what was announced, what officials have said, and what's still unknown, including that the affected algorithms weren't named. The discussion question is the timeline: is mid-2027 fast enough for everyone else to upgrade?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=ECgXTlFins4",
+          "title": "OpenAI, Anthropic Uncover Weaknesses in Internet Encryption",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/FbnJ549PtT0",
+          "title": "OpenAI and Anthropic Found Weaknesses in Web Crypto",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Blow the Whistle: Zendaya Turns the Dune: Part Three Premiere Into a Dance Party",
+      "category": "Pop culture",
+      "why_trending": "At the Dune: Part Three premiere at the TCL Chinese Theater in LA, Zendaya danced and rapped for about a minute to Too Short's 'Blow the Whistle,' a nod to her Oakland roots. The clip went viral via TMZ, the SF Chronicle, Yahoo and Hot 96.9.",
+      "talking_points": [
+        "The song choice is the story: Too Short's 'Blow the Whistle' is a Bay Area track, and the SF Chronicle framed the moment as a nod to her Oakland roots.",
+        "It was a star-packed night, with Timothée Chalamet, Florence Pugh, Anya Taylor-Joy and Jason Momoa among the cast present.",
+        "She also wore two premiere looks.",
+        "'Zendaya & Tom Holland at Dune Part Three' ranked among Virlo's top pop-culture topics on Dec 5."
+      ],
+      "host_questions": [
+        "What song would you bust out at your own movie premiere to rep where you're from?",
+        "Why do unscripted moments like this go more viral than the red-carpet looks themselves?",
+        "Two premiere looks in one night: is the outfit change part of the show now?"
+      ],
+      "angle": "Play the clip and celebrate it, then debate: in a world of carefully planned premieres, is a genuine hometown moment the best marketing a movie can get?",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/TMZ/status/2128587611887243659",
+          "title": "Zendaya dances and raps at 'Dune 3' premiere",
+          "creator": "@TMZ",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/7E5fJuKGa2M",
+          "title": "Zendaya hits the dance floor at 'Dune: Part Three' premiere reminding everyone of her roots",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/J3e6BAqRYak",
+          "title": "Zendaya Picks Tom Holland As Her Entertainer Of The Year At The Dune Part Three Premiere",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Family, Love and GTA VI: Keighley's Game Awards 2026 Hype Trailer Is Here",
+      "category": "Tech & gaming",
+      "why_trending": "On Dec 6, Geoff Keighley released his annual roughly three-minute nominee hype trailer ahead of The Game Awards on Thursday, Dec 10. He said he 'kept coming back to family, love, and what it means to care about something bigger than yourself.'",
+      "talking_points": [
+        "The show: the 13th annual Game Awards, live from the Peacock Theater in LA on Dec 10, with 29 categories, streaming free on YouTube, Twitch and more.",
+        "No teasers or world premieres in this one: it's all nominee footage, including GTA 6 and Phantom Blade Zero, with Reddit chatter about the Gears of War footage. The Game Awards thanked Mumford & Sons and Gracie Abrams.",
+        "Game of the Year nominees: Grand Theft Auto VI (leading with 8 nominations), Control Resonant, Phantom Blade Zero, Resident Evil Requiem, 007 First Light and The Legend of Zelda: Ocarina of Time.",
+        "Fan voting runs until the evening of Dec 9."
+      ],
+      "host_questions": [
+        "GTA VI has the most nominations. Is Game of the Year its to lose?",
+        "'Family and love' as the theme of a trailer full of video game action: sweet, or a stretch?",
+        "Which GOTY nominee would be your upset pick, and why?"
+      ],
+      "angle": "Have each host lock in a GOTY prediction on air and promise to revisit it after Thursday's show.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qiQQC3mxq_E",
+          "title": "Hype Trailer: The Game Awards 2026",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/thegameawards/status/2129619049126793700",
+          "title": "The Game Awards posts the nominee hype trailer",
+          "creator": "@thegameawards",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/geoffkeighley/status/2129618653801033917",
+          "title": "Keighley on the trailer's \"family, love\" inspiration",
+          "creator": "@geoffkeighley",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Emma Watson's Tearful Tribute to Harry Potter Director Chris Columbus",
+      "category": "Pop culture",
+      "why_trending": "Emma Watson made a rare public appearance to honor Harry Potter director Chris Columbus at his Hollywood Walk of Fame star ceremony and got emotional during her speech. It was covered by Variety, ABC News/GMA and Yahoo, and showed up on Virlo's Dec 5 trending scan.",
+      "talking_points": [
+        "Watson rarely makes public appearances, which is a big part of why this one caught attention.",
+        "The occasion: Chris Columbus, who directed Harry Potter, received his star on the Hollywood Walk of Fame (reported Dec 4).",
+        "Watson got emotional while speaking, and the moment was picked up by Variety, ABC News/GMA, Yahoo and others.",
+        "'Emma Watson Walk of Fame Ceremony' was on Virlo's Dec 5 trending scan."
+      ],
+      "host_questions": [
+        "Why do Harry Potter cast reunions and tributes still hit fans so hard?",
+        "Who's the teacher, coach or mentor you'd show up for the way Watson showed up for Columbus?",
+        "When a star rarely appears in public, does that make the moments they do choose mean more?"
+      ],
+      "angle": "A warm, slower beat after the big pop-culture stories: talk about the people who give us our first big break, and why public thank-yous like this resonate.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=XJOQtaR1Y8g",
+          "title": "Emma Watson speaks at Chris Columbus's Hollywood Walk of Fame star ceremony",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Everybody Was Bottle Stacking: The Kung Fu Fighting Tag-Team Challenge",
+      "category": "Funny / viral",
+      "why_trending": "A tag-team bottle-balancing challenge set to 'Everybody Was Kung Fu Fighting' is on December's TikTok trend lists from NewEngen and On4t. People take turns stacking bottles in rhythm with the song, and it has spread to YouTube Shorts too.",
+      "talking_points": [
+        "The format: players take turns stacking bottles in time with the song, so rhythm matters as much as steady hands.",
+        "The audio isn't new: it first took off a few years ago and is now back with a new challenge attached.",
+        "It's listed among December's TikTok trends by NewEngen (Dec 4 update) and On4t, and it's crossing over to YouTube Shorts, where one clip bills it as a 'Bottle Stack Boss Fight.'"
+      ],
+      "host_questions": [
+        "Who on the team would be the steady-hands stacker, and who would knock the whole tower over?",
+        "Why does a simple challenge plus a catchy old song keep working so well online?",
+        "What's the most chaotic object you'd swap in for bottles?"
+      ],
+      "angle": "Close the show light: challenge the hosts (or a listener) to try a round on the next episode, and debate whether the trend is about skill or just the joy of the song.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/Z-nAAoVdCoY",
+          "title": "Kung Fu Fighting! Bottle Stack Boss Fight",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/zqbMSou1RBo",
+          "title": "The Kung Fu Bottle Stack Song Was Recorded in 10 Minutes",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
