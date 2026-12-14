@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T12:45:00Z",
+  "note": "A mom-reporter steals the postgame, a deadly blast near Belgrade, Philly lands the 2028 DNC, Path of Exile 2 nearly hits a million players, SRK's King trailer keeps fans waiting, and the internet goes to pordland.",
+  "segments": [
+    {
+      "title": "Mom's on the Mic: Jordan Scott's Postgame Interview Goes Viral",
+      "category": "Funny / viral",
+      "why_trending": "Michigan State sophomore Jordan Scott scored a career-high 20 points, then got interviewed after the game by Big Ten Network reporter Christy Winters Scott, who is also his mom. The clip spread fast after Magic Johnson shared it on X.",
+      "talking_points": [
+        "Scott scored a career-high 20 points, 16 of them in the second half, going 7-for-8 from the field, 2-for-3 from three and 4-for-4 at the line (per HEAVY), as the No. 4 Spartans beat Merrimack 83-55 on Saturday, Dec 12.",
+        "His mother, Christy Winters Scott, called the game for Big Ten Network and then ran his postgame interview.",
+        "She asked, \"Where are we going to eat after?\" and closed with a jab about cleaning his room.",
+        "Magic Johnson shared the clip, FOX College Hoops and Mostly Hoops posted it, and Tom Izzo joked she \"must have brought him a Christmas cookie.\""
+      ],
+      "host_questions": [
+        "Would you rather have your parent interview you on live TV after your best game or after your worst one?",
+        "Is this the best postgame interview of the season, or is that 'clean your room' line carrying the whole thing?",
+        "What question would your mom ask you on camera that would embarrass you most?"
+      ],
+      "angle": "Is this a conflict of interest or the most wholesome thing in sports media? Have the hosts argue it out, but they'll probably agree she nailed it.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/CBBonFOX/status/2131859805279248525?ref_src=twsrc%5Etfw",
+          "title": "Jordan Scott's postgame interview with his mom",
+          "creator": "@CBBonFOX",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/MostlyHoopsShow/status/2131861756880499166",
+          "title": "Career-high 20 and a postgame interview with his mom, Christy",
+          "creator": "@MostlyHoopsShow",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/MagicJohnson/status/2132161886674387108",
+          "title": "Magic Johnson reacts to the mother-son interview",
+          "creator": "@MagicJohnson",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Deadly Blasts at Serbian Explosives Plant Near Belgrade",
+      "category": "News",
+      "why_trending": "Explosions at a state-owned munitions and chemical plant in Baric, a suburb of Belgrade, killed 14 people and injured more than 1,700. Video of the blasts and the fire that followed has been widely shared by news outlets.",
+      "talking_points": [
+        "The blasts happened on Dec 12. Reuters and AP report the death toll rose from 11 to 14 on Sunday.",
+        "More than 1,700 people were injured and hundreds of homes were damaged. Reuters says about 240 people were still in hospital.",
+        "Authorities tightened security at defence sites and have not ruled out sabotage.",
+        "The investigation has been handed to prosecutors."
+      ],
+      "host_questions": [
+        "What do residents near Baric need most from authorities right now: answers, support or both?",
+        "How should the public weigh speculation about the cause while prosecutors are still investigating?"
+      ],
+      "angle": "Keep this one straightforward and respectful: give the confirmed facts, think of the victims and their families, and note that the cause is still under investigation.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=M57n57SSxcA",
+          "title": "Huge blasts level Serbian explosives factory",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=A_BV9WQY7aE",
+          "title": "Blasts rip through explosives factory in Serbian town of Baric",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=6hLmZgCbTWA",
+          "title": "Videos show huge fire after deadly blasts near Serbian capital",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Philly Wins the 2028 DNC",
+      "category": "News",
+      "why_trending": "On Sunday, Dec 13, the Democratic National Committee chose Philadelphia over Chicago and three other finalists to host the 2028 Democratic National Convention.",
+      "talking_points": [
+        "The convention is set for Aug 7-10, 2028, at Xfinity Mobile Arena.",
+        "Philadelphia beat Chicago and three other finalists.",
+        "Denver is the only finalist for the 2032 convention.",
+        "NBC News, The Hill, Yahoo and local TV covered the announcement."
+      ],
+      "host_questions": [
+        "What makes a city a good host for a national political convention?",
+        "Why announce a convention more than a year and a half in advance, and what do host cities do with all that lead time?",
+        "With Denver the only finalist for 2032, should parties lock in host cities even earlier?"
+      ],
+      "angle": "A neutral look at how convention host cities get picked, and what landing one means for the city that wins.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=XoLLT9UDbpE",
+          "title": "Philadelphia picked to host 2028 Democratic National Convention",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Path of Exile 2 Goes Free and Nearly Hits a Million Players",
+      "category": "Tech & gaming",
+      "why_trending": "Path of Exile 2 left early access with Version 1.0 on Dec 11 and went free-to-play on PC and consoles. Developer Grinding Gear Games reports a peak of 958,000 concurrent players across all platforms.",
+      "talking_points": [
+        "The all-platform peak of 958,000 came on Dec 14 (NZ time), more than double the previous record of 422,000 set last May.",
+        "Steam alone peaked at 682,105 (per SteamDB, via Insider Gaming/Instant Gaming), beating the early-access peak of about 580,000. AllKeyShop says that puts it in Steam's all-time top 20.",
+        "The 1.0 update added the Duelist class and swords.",
+        "For contrast, Escape from Tarkov's servers were offline the same weekend, with maintenance extended indefinitely and compensation promised to players."
+      ],
+      "host_questions": [
+        "How much of this record is the 1.0 content, and how much is just the word 'free'?",
+        "How many of these players will still be around a month from now?",
+        "Duelist and swords: which new class or weapon would actually get you to download it?"
+      ],
+      "angle": "Free-to-play as rocket fuel: one big launch weekend shows how much going free can grow an audience, while another game's servers sat dark the same weekend.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/pathofexile/status/2132313369847996587?ref_src=twsrc%5Etfw",
+          "title": "Path of Exile thanks players for the launch weekend",
+          "creator": "@pathofexile",
+          "views_note": "958K peak concurrent players (per Grinding Gear Games)"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=3vUfkwj2uUw",
+          "title": "We NEED to Talk About Path of Exile 2 1.0 Launch",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Long Live the King? SRK's Trailer Countdown Keeps Fans Waiting",
+      "category": "Pop culture",
+      "why_trending": "The trailer for Shah Rukh Khan's action thriller \"King\" was widely expected on Dec 14, and \"King trailer drops today with Suhana Khan pairing\" trended on X. Director Siddharth Anand fed the hype with countdown posts, including a one-word \"O N E\" on Dec 13.",
+      "talking_points": [
+        "Per Deccan Herald, the makers never officially announced a release time. The trailer was delayed amid a global Meta outage, and there are unconfirmed reports that it has been pushed to Dec 15.",
+        "It's SRK's first on-screen pairing with his daughter Suhana Khan. The cast also includes Deepika Padukone, Abhishek Bachchan, Rani Mukerji, Anil Kapoor, Arshad Warsi and Raghav Juyal.",
+        "The earlier title teaser drew more than 90 million views across social media in 24 hours (per Sacnilk). The film opens in theaters Dec 24.",
+        "Fan speculation only: some fans claim the trailer is unusually long and that Aryan Khan has a cameo. Neither is verified."
+      ],
+      "host_questions": [
+        "Is a countdown without an official release time a smart way to build hype, or does it just set fans up for disappointment?",
+        "What's the bigger draw: SRK and Suhana together, or that stacked supporting cast?",
+        "When fans are desperate for news, how much should anyone trust 'insider' rumors like cameo leaks?"
+      ],
+      "angle": "The hype for a trailer that hasn't dropped yet: how a director's countdown posts, a Meta outage and unconfirmed rumors made the wait into a story of its own.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/justSidAnand/status/2132015115079962887?ref_src=twsrc%5Etfw",
+          "title": "Siddharth Anand's countdown post",
+          "creator": "@justSidAnand",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/sidkannan/status/2132346128263946533",
+          "title": "King: Shah Rukh Khan's trailer set to drop today",
+          "creator": "@sidkannan",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Welcome to Pordland: The 'Third Thing' Meme Explained (Sort Of)",
+      "category": "Funny / viral",
+      "why_trending": "ThePrint (Dec 12) traced an absurd meme format built on made-up \"third things\" like \"pord,\" \"sicnorp\" and \"pleccative numbers.\" It started on X in August, moved to Instagram reels, and is closing out 2026.",
+      "talking_points": [
+        "The made-up words include \"Trian,\" \"pord,\" \"sicnorp,\" \"pleccative numbers,\" \"Zobin\" and \"GM time,\" plus made-up places like \"pordland,\" \"vorpfield\" and \"sicnorpia.\"",
+        "According to ThePrint, it started on X in August and then spread through Instagram reels.",
+        "ThePrint also traces a comment-section joke: in early December, US creator Emmett Scott asked followers to comment \"Washington,\" and Malayali creator Mridul switched it to \"Ezhuthachan.\"",
+        "Its whole appeal is that it doesn't mean anything, which is exactly why people keep it going."
+      ],
+      "host_questions": [
+        "On air, right now: everyone invent a 'third thing.' What is it and what does it do?",
+        "Why do totally meaningless memes sometimes last longer than ones that are actually clever?",
+        "Would you move to pordland, vorpfield or sicnorpia, and why?"
+      ],
+      "angle": "A fun closer: is nonsense humor the internet's purest art form, or just its way of coping with a long year? Let the hosts play along.",
+      "clips": [
+        {
+          "platform": "Instagram",
+          "url": "https://www.instagram.com/p/DgupADfMl8G/",
+          "title": "Pord/vorp 'third thing' meme reel",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/RP6hlKQOuzw",
+          "title": "Third-thing meme short",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/kittenfacerb/status/2127567883794628648",
+          "title": "Third-thing meme post",
+          "creator": "@kittenfacerb",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
