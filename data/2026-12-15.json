@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T13:00:00Z",
+  "note": "Sonic 4's record-breaking trailer, the G20 Miami moments everyone's clipping, ChatGPT that drives your computer by voice, Gotye vs. Doechii, a 'take me to Chanel' TikTok trend and one very heavy cat.",
+  "segments": [
+    {
+      "title": "Gotta Go Viral: Sonic 4's Trailer Smashes the Game-Movie Record",
+      "category": "Pop culture",
+      "why_trending": "The first trailer for Sonic the Hedgehog 4 pulled 161 million views in 24 hours, per Variety, the biggest debut ever for a video game adaptation. It beat both Super Mario movies and trails only Transformers: Rise of the Beasts (238M) among Paramount's 24-hour debuts.",
+      "talking_points": [
+        "161M views in 24 hours passes The Super Mario Bros. Movie and The Super Mario Galaxy Movie, and it's Paramount's second-biggest 24-hour trailer debut behind Transformers: Rise of the Beasts (238M).",
+        "The plot: Amy, a hammer-wielding hedgehog, warns that Dr. Robotnik is alive and plans to rewrite history. That sends Sonic, his friends and Shadow on a time-travel adventure against Robotnik and Metal Sonic.",
+        "The cast is stacked: Jim Carrey, Ben Schwartz, Idris Elba, Keanu Reeves, James Marsden, Tika Sumpter, Ben Kingsley, Matt Berry, Nick Offerman, Richard Ayoade, plus Kristen Bell in a role that hasn't been announced.",
+        "Sonic 3 made just under $500M worldwide, and commenters spotted a \"Lancelot Shadow\" reference at the top of the new trailer. The film is directed by Jeff Fowler and due in 2027."
+      ],
+      "host_questions": [
+        "Has Sonic quietly become the most reliable video game movie franchise, and is it overtaking Mario?",
+        "Time travel plus Metal Sonic plus Shadow: is that peak fan service or one storyline too many?",
+        "Kristen Bell's role hasn't been announced. Who do we think she's playing, and who should she play?"
+      ],
+      "angle": "Do trailer views actually mean box office anymore, or is 161M in a day mostly a measure of how much the internet loves to rewatch a hedgehog?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=a-bChZruHd0",
+          "title": "Sonic the Hedgehog 4 — trailer",
+          "creator": "",
+          "views_note": "161M views in first 24 hours (per Variety)"
+        }
+      ]
+    },
+    {
+      "title": "G20 Miami: The Summit Moments Everyone's Clipping",
+      "category": "News",
+      "why_trending": "The 21st G20 leaders' summit is underway at Trump National Doral Miami (Dec 14–15), with the US hosting and Donald Trump as chair. Alongside the US-China trade talks, short clips from the summit floor are spreading fast on social media.",
+      "talking_points": [
+        "The policy story: Xi Jinping's opening address urged open trade and Trump touted tariffs (SBS). US officials described the Trump-Xi talks as a stocktaking aimed at extending a trade truce that expires next month (Reuters via Sunday Guardian). The US and India also signed a trade deal that Trump put at at least $500B (Anadolu).",
+        "The most-shared clip: during Xi's Monday plenary speech, a man in a suit stopped a waiter carrying a tray of glasses behind him and led him away while Xi kept speaking. Sunday Guardian reports no official explanation has been given.",
+        "More moments, per JFeed: Xi drank from his own white thermos rather than the hosts' water, which prompted online speculation (citing SCMP). Russian FM Sergei Lavrov arrived in jeans and a short-sleeved polo while Putin joined by video link. Von der Leyen addressed Putin directly: \"You can end it any day. Why not today?\"",
+        "Trump said of the 14 extra guest leaders: \"These are very respected people, and they'll be a little bit quieter, I hope\" (JFeed). Separately, clips circulated of Trump appearing to nod off during the summit, which PinkNews reported under the headline \"Trump appears to nod off at the G20 he's hosting at his own golf resort.\""
+      ],
+      "host_questions": [
+        "Why does a waiter and a tray of glasses travel further online than a trade truce?",
+        "What do small details like a personal thermos or a casual outfit actually tell us at a summit, if anything?",
+        "Does a summit's viral side help or hurt public understanding of what actually gets agreed there?"
+      ],
+      "angle": "Spectacle vs. substance: the clips are about waiters, thermoses and dress codes, but the stakes are a US-China trade truce and a US-India trade deal. Which one will people remember from Miami?",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/GaffarYakinca/status/2132635064122986731?ref_src=twsrc%5Etfw",
+          "title": "Waiter stopped by security during Xi's G20 speech",
+          "creator": "@GaffarYakinca",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=zvmqYdIclBY",
+          "title": "Clip circulating of Trump appearing to nod off at the G20 (uploader's title: \"Trump Falls Asleep At G20 Summit In Miami!\")",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Faster Than Your Mouse: OpenAI's Skydive Lets ChatGPT Drive Your Computer",
+      "category": "Tech & gaming",
+      "why_trending": "On Dec 14 OpenAI launched Skydive in the desktop ChatGPT app and in Codex. It lets you control your computer in real time by talking or typing, and you can jump in to redirect it. TechCrunch, CNBC, MacRumors and The Decoder all covered the launch.",
+      "talking_points": [
+        "Speed is the headline. OpenAI says Skydive is 17x faster than its existing Voice offering, and in \"fastest\" mode it can click 300 times per minute. A team member said \"we are now faster than the keyboard and mouse.\"",
+        "It's Pro only: about 5 hours a week on the $100 plan and about 25 hours a week on the $500 plan. OpenAI's Ari Weinstein called it \"a bit compute-intensive.\"",
+        "Safety: a new two-stage real-time system pairs a probe on the model's internal activations with a reasoning reviewer.",
+        "The demo video features actor and writer Danny Kurtzman, who has muscular dystrophy, editing video by voice. He called it \"a gift.\""
+      ],
+      "host_questions": [
+        "Would you let an AI click 300 times a minute on your computer? What's the first task you'd hand over, and what's off-limits?",
+        "Five hours a week for $100: is time-metered AI the future of subscriptions?",
+        "Is the biggest story here speed, or accessibility for people who can't easily use a keyboard and mouse?"
+      ],
+      "angle": "OpenAI is marketing this on speed, but the most persuasive part of the demo is accessibility. Which pitch will actually win over regular users?",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/OpenAIDevs/status/2132559140262416852",
+          "title": "\"You can now control your computer in real time with Skydive in ChatGPT and Codex\"",
+          "creator": "@OpenAIDevs",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Somebody That I Used to Sue: Gotye Takes Doechii to Court Over \"Anxiety\"",
+      "category": "Pop culture",
+      "why_trending": "Gotye has filed a federal copyright suit seeking at least US$10M over the \"Somebody That I Used to Know\" sample in Doechii's Grammy-winning \"Anxiety.\" Doechii's team says it had consent. The suit was reported Dec 11–14.",
+      "talking_points": [
+        "Gotye (Wouter De Backer) alleges he never approved the sample and says he has \"not received a single dollar.\" The suit names Doechii, Capitol Records, Universal Music Group and Top Dawg Entertainment.",
+        "According to the suit, royalty-split talks never closed. Gotye's side offered 75% of net streaming, 15% of physical and a $15K advance; UMG countered with 60%, 12% and $20K.",
+        "Doechii's team says it had consent, and in her Grammy speech she thanked Gotye for \"clearing the sample.\" The claims in the suit are allegations, and no court has ruled on them.",
+        "The song's path: first posted to YouTube in 2019, viral on TikTok in early 2025, a No. 9 peak on the Hot 100 and the Grammy for Best Music Video."
+      ],
+      "host_questions": [
+        "If the two sides were already trading royalty offers, how does it end up as a $10M lawsuit?",
+        "Should a TikTok virality boom years after a song's release change how samples get cleared and paid for?",
+        "Gotye offered 75% of streaming and UMG countered with 60%. Who has the stronger hand when the sample is the hook?"
+      ],
+      "angle": "Treat it as allegations against a stated defense: a public Grammy thank-you on one side, an unsigned royalty deal on the other. Does the case say more about one song or about how sampling works in the TikTok era?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/embed/8UVNT4wvIGY?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=en-US&autohide=2&wmode=transparent",
+          "title": "Gotye — Somebody That I Used to Know (ft. Kimbra)",
+          "creator": "Gotye",
+          "views_note": "~2.7B Spotify streams for the song (per ABC)"
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/embed/riCP9x31Kuk?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=en-US&autohide=2&wmode=transparent",
+          "title": "Doechii — Anxiety",
+          "creator": "Doechii",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "\"Driver, Take Me to Chanel\": Luxury Energy, Budget Transport",
+      "category": "Funny / viral",
+      "why_trending": "A TikTok lip-sync trend has creators delivering a woman's line \"take me to Chanel\" to their driver, filmed in deliberately unglamorous or ironic transport settings. Trend tracker Virlo lists it as Fresh, with 56 creators this week, up 1300% (14x) on last week.",
+      "talking_points": [
+        "The format: lip-sync the audio of a woman telling her driver to \"take me to Chanel,\" with a ride that is anything but luxury.",
+        "Virlo first saw the trend on Nov 14 and now counts 56 creators this week, 14x last week's number.",
+        "Top clips per Virlo: @pholo049 at ~2.9M views, @eythanyeoh at ~2.2M and @vexlorefx1 at ~1.7M."
+      ],
+      "host_questions": [
+        "What's the least glamorous \"driver\" you could pull this off with?",
+        "Why is ironic luxury such reliable comedy online?",
+        "Where would you tell your driver to take you, and what would you actually be riding in?"
+      ],
+      "angle": "",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@pholo049/video/7718367711964712205",
+          "title": "Driver take me to Chanel",
+          "creator": "@pholo049",
+          "views_note": "~2.9M views (per Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@eythanyeoh/video/7718624536916249857",
+          "title": "Driver take me to Chanel",
+          "creator": "@eythanyeoh",
+          "views_note": "~2.2M views (per Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@vexlorefx1/video/7717295586491321631",
+          "title": "Driver take me to Chanel",
+          "creator": "@vexlorefx1",
+          "views_note": "~1.7M views (per Virlo)"
+        }
+      ]
+    },
+    {
+      "title": "Gravity Wins: The Cat vs. the Window Perch",
+      "category": "Funny / viral",
+      "why_trending": "Tag24 picked it as its Viral Video of the Day for Dec 14: an orange cat settles into a suction-cup window bed, and his weight slowly drags the perch down until it closes on him.",
+      "talking_points": [
+        "The setup: an orange cat, a new suction-cup window bed, and physics doing the rest.",
+        "The perch sinks slowly under him until it folds closed on him, which is the whole joke.",
+        "The clip comes from TikTok user @lisa.kurup. No view count has been reported."
+      ],
+      "host_questions": [
+        "Is this the cat's fault, the perch's fault, or the fault of whoever bought it?",
+        "Why are orange cats always the main character in videos like this?",
+        "What's the best pet-versus-product fail you've ever seen?"
+      ],
+      "angle": "",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@lisa.kurup/video/7717677819182009631",
+          "title": "Cat weighs down his new window perch",
+          "creator": "@lisa.kurup",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
