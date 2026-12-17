@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T12:44:06Z",
+  "note": "Trailer season dominates the day: a voice-casting fight over Aslan and the first look at Hunt for Gollum, plus the Kai Cenat Avengers fallout, a four-state AI lawsuit and 11 rescue dogs looking for homes.",
+  "segments": [
+    {
+      "title": "Aslan Gets a New Roar: The Meryl Streep Narnia Backlash",
+      "category": "Pop culture",
+      "why_trending": "Netflix dropped the second trailer for Greta Gerwig's \"Narnia: The Magician's Nephew\" on Dec 15, and the loudest reaction is to Meryl Streep voicing Aslan, a role Liam Neeson voiced in the three earlier films. Trend tracker Virlo clocked Narnia trailer chatter at 303K–416K views per hour on Dec 16–17.",
+      "talking_points": [
+        "The second trailer for Gerwig's \"The Magician's Nephew\" landed Tuesday, Dec 15; the film opens in theaters Feb 12.",
+        "Per THR (via Yahoo), nine petitions have over 21,000 combined signatures, the largest one (launched in September) over 15,000, and a new Change.org petition by Erik Kain passed 500 signatures on its first day.",
+        "Netflix declined to comment on the backlash.",
+        "Christian commentators and Narnia fans posted mixed takes on X (collected by Crosswalk), including theology professor Rhyne Putman, Aaron Earls of The Wardrobe Door and David French."
+      ],
+      "host_questions": [
+        "How much does a voice actor matter when the character is a talking lion? Would you notice the change if no one told you?",
+        "Does an online petition ever actually change a casting decision, or is it just a way to be heard?",
+        "Liam Neeson owned this role for three films. Is it fair to judge Streep's Aslan off a couple of trailer lines?"
+      ],
+      "angle": "Debate framing: bold reinvention or messing with a beloved character? One host defends taking new swings with a classic, the other argues some roles come with fan expectations attached.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/rhyneputman/status/2133012314744115360",
+          "title": "Rhyne Putman (theology professor) reacts to Streep's Aslan",
+          "creator": "@rhyneputman",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/WardrobeDoor/status/2132842602299056335",
+          "title": "Aaron Earls (The Wardrobe Door) on the trailer",
+          "creator": "@WardrobeDoor",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/DavidAFrench/status/2133052199920087247",
+          "title": "David French weighs in on the Aslan casting",
+          "creator": "@DavidAFrench",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Kai Cenat vs. The Avengers: The Stream That Ended Itself",
+      "category": "Funny / viral",
+      "why_trending": "Kai Cenat capped a Disney-sanctioned, four-day, 15-film Marvel marathon with a Dec 12 stream featuring Avengers: Doomsday cast members, and it got chaotic fast. His YouTube upload had nearly 6M views by Dec 14, and Virlo still lists Kai Cenat/MCU memes as a steady trend on Dec 17.",
+      "talking_points": [
+        "The marathon peaked at over 300,000 viewers per Kotaku, and Cenat dozed off during part of The Avengers.",
+        "The finale stream brought in cast members including Chris Evans and Robert Downey Jr., plus Kevin Feige.",
+        "Cenat yelled at the group to \"shut the f— up\" so he could ask a question, then apologized; Downey fiddled with the setup and pressed a key that ended the broadcast.",
+        "Reaction split: critics called it disrespectful, while others pointed out the actors were talking over him."
+      ],
+      "host_questions": [
+        "Who was in the wrong here: the streamer yelling at movie stars, or the movie stars talking over the host on his own stream?",
+        "Robert Downey Jr. accidentally ending the stream: funniest possible ending, or the most Tony Stark thing ever?",
+        "Could you survive a four-day, 15-film marathon without falling asleep? Which movie would take you out?"
+      ],
+      "angle": "Streaming culture meets Hollywood press tour: when a studio hands its stars to a streamer, whose rules apply?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=o7RZhs3tSPo",
+          "title": "I FINALLY MET THE AVENGERS",
+          "creator": "Kai Cenat",
+          "views_note": "~6M views by Dec 14 (Mashable)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@complex/video/7718495164179696926",
+          "title": "Kevin Feige's \"Look at these numbers\" moment",
+          "creator": "@complex",
+          "views_note": ""
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@bradensmith02/video/7717885616842673438",
+          "title": "Kai Cenat x Avengers meme",
+          "creator": "@bradensmith02",
+          "views_note": "6.5M views (Virlo)"
+        }
+      ]
+    },
+    {
+      "title": "Four States Take AI Labs to Court Over \"High-Risk\" Models",
+      "category": "News",
+      "why_trending": "On Dec 16, the attorneys general of New Mexico, Rhode Island, Kentucky and New Hampshire filed a federal suit seeking to halt training and release of high-risk AI models until independent monitors find them safe. The defendants include Anthropic, OpenAI, Google/Alphabet, Meta, SpaceX and Chinese firms including Alibaba, DeepSeek and Moonshot AI.",
+      "talking_points": [
+        "The suit was filed in federal court in Rhode Island, led by New Mexico Attorney General Raúl Torrez, and argues frontier AI development is an \"ultrahazardous\" activity.",
+        "Beyond an injunction, it asks for incident reporting, whistleblower protections and at least 10% of compute for safety research; it cites 16 whistleblowers and experts and seeks no financial penalties beyond fees.",
+        "Company responses: Anthropic said it agrees independent evaluations should be required by law but disagrees with the suit's claims; OpenAI also issued a statement.",
+        "Separately, the same day, Meta announced teen limits on Instagram and Facebook: 15-minute break reminders now, and from February a default two-hour daily cap only parents can lift plus a midnight–6am curfew, tied to its August settlement with state AGs (Gizmodo)."
+      ],
+      "host_questions": [
+        "Should rules for new technology be set by courts, by lawmakers, or by the companies themselves?",
+        "The suit asks for no money beyond fees, just changes in how models are built and released. Does that change how you read it?",
+        "On the Meta news: would a two-hour daily cap and a midnight curfew have changed your teenage years?"
+      ],
+      "angle": "Keep it straight news: lay out what the states are asking for and how the companies responded, and let listeners weigh in. Pair it with the Meta teen-limits news as a broader look at states pushing tech companies on safety.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/AP/status/2133193967655154138",
+          "title": "AP: Four states sue AI companies including OpenAI and Google",
+          "creator": "@AP",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/NewsHour/status/2133346083279376707",
+          "title": "PBS News on the states' suit",
+          "creator": "@NewsHour",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=fnA_cBxD6QM",
+          "title": "BREAKING: 4 States Sue OpenAI, Google, Meta and Anthropic to Halt 'High-Risk' AI",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Back to Middle-earth: First Look at The Hunt for Gollum",
+      "category": "Pop culture",
+      "why_trending": "Warner Bros. released the first trailer for Andy Serkis's Lord of the Rings prequel on Dec 14, giving fans their first look at Jamie Dornan as Aragorn. Virlo tracked it at up to 93K views per hour on Dec 16.",
+      "talking_points": [
+        "First looks at Jamie Dornan as Aragorn, Anya Taylor-Joy as Seren and Leo Woodall as Halvard.",
+        "Ian McKellen, Lee Pace and Elijah Wood return, and Kate Winslet is in the cast.",
+        "Consequence called it a minimal-dialogue teaser that looks close to Peter Jackson's films.",
+        "It hits theaters Dec 17, 2027, exactly a year from today."
+      ],
+      "host_questions": [
+        "Jamie Dornan as Aragorn: does he pull it off, or is Viggo Mortensen impossible to follow?",
+        "Is looking just like Peter Jackson's films the right move, or should a new chapter try a new look?",
+        "Two big fantasy trailers in one week: Narnia or Middle-earth, which one are you buying a ticket for?"
+      ],
+      "angle": "Good contrast with the Narnia segment: one franchise is getting backlash for changing a voice, the other is being described as looking close to the originals. How much do fans really want new versions to change?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=Q87Ws4-1A8o",
+          "title": "The Hunt for Gollum — first trailer",
+          "creator": "Warner Bros.",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Gaming Roundup: The GTA 6 Knife Flight and Big Sales Numbers",
+      "category": "Tech & gaming",
+      "why_trending": "A GTA 6 player finally landed the game's hardest knife-flight stunt after more than 15 tries, and Shacknews highlighted it. On Dec 16, Pragmata and Detroit: Become Human both hit big sales milestones.",
+      "talking_points": [
+        "The knife-flight stunt took 15+ attempts before it finally landed (posted Dec 15).",
+        "Capcom's Pragmata passed 3 million units sold, up from its previous reported milestone of 2.5 million.",
+        "Quantic Dream says Detroit: Become Human has now sold 20 million copies worldwide."
+      ],
+      "host_questions": [
+        "How many tries would you give a stunt before giving up: 5, 15, or as long as it takes?",
+        "Detroit: Become Human at 20 million copies. What makes a choose-your-path story game keep selling for so long?",
+        "What's the most pointless-but-glorious thing you've ever spent an evening trying to pull off in a game?"
+      ],
+      "angle": "Quick-hit segment: one big stunt and two big numbers. The fun debate is persistence versus obsession.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/farzam_plays/status/2132667435560169509",
+          "title": "GTA 6 knife-flight stunt finally landed",
+          "creator": "@farzam_plays",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Wario64/status/2133023245251321921",
+          "title": "Pragmata passes 3 million sold",
+          "creator": "@Wario64",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Quantic_Dream/status/2133230696139215310",
+          "title": "Detroit: Become Human hits 20 million",
+          "creator": "@Quantic_Dream",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Good Boys Take the Pitch: Espanyol's Rescue Dog Walkout",
+      "category": "Funny / viral",
+      "why_trending": "Before their Dec 14 LaLiga match against Celta Vigo, each of RCD Espanyol's 11 starters walked onto the pitch with a rescued dog looking for a home. The clip spread across outlets in Spain, France, Mexico and India, and Virlo tracked it at 19K–33K views per hour.",
+      "talking_points": [
+        "This is the fourth year of the club's campaign against pet abandonment, under the message \"Juntos, les encontraremos un nuevo hogar\" (\"Together, we'll find them a new home\").",
+        "Fans also donated food, blankets and towels at the stadium.",
+        "The match itself ended 1-1, but the dogs stole the show."
+      ],
+      "host_questions": [
+        "Should every sports team copy this? Which league would you want to see do it next?",
+        "Would a dog walkout make you more likely to adopt, or just more likely to rewatch the clip ten times?",
+        "If you could pick an animal to walk out with at your own job, what would it be?"
+      ],
+      "angle": "Feel-good closer: a simple idea from a club that has done it four years running.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/RCDEspanyol/status/2132570577210630323?ref_src=twsrc%5Etfw",
+          "title": "Espanyol: fourth year asking for homes for 11 dogs",
+          "creator": "@RCDEspanyol",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/RCDEspanyol/status/2132557602848698397?ref_src=twsrc%5Etfw",
+          "title": "\"Ja són aquí els protagonistes de la nit\"",
+          "creator": "@RCDEspanyol",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/4c0OiuPJNK0",
+          "title": "Espanyol players walk out with dogs",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
