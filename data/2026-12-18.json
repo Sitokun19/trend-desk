@@ -1,0 +1,249 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T12:49:39Z",
+  "note": "Congress overrides a veto on the Epstein files and Nvidia surges after a Senate hearing, then it's a robot cook, a Doomsday record with its own meme, Santa Haaland and a surprise for Rita Moreno.",
+  "segments": [
+    {
+      "title": "Congress Overrides Trump's Veto of the Epstein Files Bill",
+      "category": "News",
+      "why_trending": "On Dec 17, Congress overrode President Trump's veto of the Epstein Files Transparency Act II, making it law by votes of 415-5 in the House and 98-1 in the Senate (ABC News). Multiple outlets livestreamed the votes on YouTube.",
+      "talking_points": [
+        "What it does: state attorneys general and victims can sue the Justice Department in federal court to compel release of more DOJ files on Jeffrey Epstein and Ghislaine Maxwell. It sets no release deadline.",
+        "The president's case: his veto message said the bill fails to protect witnesses who helped law enforcement, would violate victims' privacy and would \"not result in any additional public transparency.\"",
+        "The administration's legal case: a letter from Attorney General Todd Blanche and presidential counsel Will Scharf said it would drag DOJ into litigation for years and \"violates the separation of powers.\" Blanche said DOJ will fight parts in court but comply with the parts it deems constitutional.",
+        "The background: the first act was signed in November 2025, and about 3 million of about 6 million DOJ pages were released in January 2026."
+      ],
+      "host_questions": [
+        "Supporters want a way to compel more disclosure; the administration warns about witness safety and victims' privacy. How should those goals be weighed against each other?",
+        "The law relies on lawsuits rather than a release deadline. What are the strengths and drawbacks of leaving disclosure to the courts?",
+        "What would you want to see next to judge whether this law is working as intended?"
+      ],
+      "angle": "Straight news, no jokes. Give equal time to both sides: the near-unanimous vote in Congress for a route to more disclosure, and the administration's objections on privacy, witness protection and separation of powers. Take a clear pause before the next segment.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=9gUxc_CkMwU",
+          "title": "BREAKING: Senate overrides Trump veto of Epstein bill, making it law",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=VOpYxEg5TUY",
+          "title": "Senate votes to override Trump's veto of bipartisan Epstein bill",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/RepThomasMassie/status/2133423325346939167",
+          "title": "Rep. Thomas Massie announces the House override vote",
+          "creator": "@RepThomasMassie",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Robot Chef, Strange Kitchen: Physical Intelligence's π₁ Makes Dinner",
+      "category": "Tech & gaming",
+      "why_trending": "On Dec 16, Physical Intelligence unveiled its π₁ robot model with videos of it cooking dinner in an apartment, using utensils and an ingredient mix it hadn't seen in training. The launch post drew 1.6M+ views within a day, per CellCog.",
+      "talking_points": [
+        "Dinner isn't the only trick: the demos also show it dialing in espresso, unloading groceries and making wire harnesses.",
+        "The company says its task horizon is now 6 minutes 53 seconds, versus 39 seconds for its best model about eight months earlier.",
+        "The fine print: that comes from the company's own 300-prompt benchmark, it hasn't been independently repeated, and the success rate wasn't disclosed. The company itself said \"it will probably fail in many of those scenarios\" and \"we have a long way to go.\"",
+        "You can't buy one: there's no public release or price. Reuters and Forbes reportedly put a same-day raise at about $1.5B at a $20.6B valuation."
+      ],
+      "host_questions": [
+        "What's the first chore you'd hand over to a robot, and which one would you never trust it with?",
+        "The robot cooks you dinner in your own kitchen. Are you taking the first bite, or is someone else going first?",
+        "How much should a company-made demo video convince us, and what would you need to see to be a believer?"
+      ],
+      "angle": "Debate framing: kitchen revolution or great demo reel? One host is ready to clear counter space, the other wants independent tests and a success rate first.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/physical_int/status/2133217799464165405",
+          "title": "Introducing π₁: watch it cook a dish, unload groceries and make wire harnesses",
+          "creator": "@physical_int",
+          "views_note": "1.6M+ views within a day (CellCog)"
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Rainmaker1973/status/2133468488341590051",
+          "title": "Massimo shares the π₁ cooking demo",
+          "creator": "@Rainmaker1973",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "\"Not That I Know Of\": Nvidia Jumps After Lutnick Testifies",
+      "category": "Tech & gaming",
+      "why_trending": "Nvidia shares rose 11.75% on Dec 17 after Commerce Secretary Howard Lutnick told the Senate Banking Committee he did not believe CEO Jensen Huang should be indicted (Euronews, Yahoo Finance). Senators are probing how Nvidia AI chips reached China.",
+      "talking_points": [
+        "Asked if Huang put national security at risk, Lutnick answered: \"Not that I know of.\"",
+        "At the center of the probe: Singapore-based customer Megaspeed is suspected of funneling chips, and it denies wrongdoing.",
+        "What's next: Lutnick said a rule requiring location-verification software in chips would come within weeks.",
+        "The reaction: Sen. Andy Kim called for Lutnick to resign, while the White House said Trump has \"complete confidence\" in him. Other chip stocks climbed too, with AMD up 11.6% and Broadcom up 7.9%."
+      ],
+      "host_questions": [
+        "What does it say about markets when a few sentences in a Senate hearing can come with a move this big?",
+        "Once a chip is sold, how responsible should its maker be for where it ends up?",
+        "Chips that can verify their own location: smart safeguard, or a feature that raises new questions?"
+      ],
+      "angle": "Keep it neutral: no one's guilt is ours to call. The bigger debate is whether powerful chips can be tracked once they leave the factory, and who should do the tracking.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=NxpjtsMvZtE",
+          "title": "Watch: Lutnick says Jensen Huang shouldn't be indicted",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=k_yo6XU1cBM",
+          "title": "US Senate Grills Lutnick Over Alleged Diversion Of Advanced Nvidia Chips To Beijing",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Doomsday. Doomsday. You Like That? The Record and the Meme",
+      "category": "Pop culture",
+      "why_trending": "Avengers: Doomsday took more than $72M in Thursday previews on Dec 17, reported as a preview-night record (Fantasy Land News). Meanwhile, TikTok is lip-syncing a deadpan Robert Downey Jr. interview soundbite, with 44.8M total views across 240 posts as of Dec 16 (meme.com).",
+      "talking_points": [
+        "It edges past Spider-Man: Brand New Day, which held the prior $72M preview record. Weekend projections run from about $300M to more than $400M, and the number to beat is Brand New Day's $360M domestic opening.",
+        "Critics and crowds disagree: 42% from critics versus 85% from audiences on Rotten Tomatoes as of 6:45am ET Dec 18. It's reported as the lowest-rated Marvel Studios film on the site.",
+        "The meme: people mouth \"Doomsday. Doomsday. You like that? Not really.\" over captions about a niche obsession. Virlo counted 562 creators in the past week, and Charli D'Amelio and Joe Jonas have both joined in.",
+        "It had company: Dune: Part Three opened the same day with more than $19M in previews."
+      ],
+      "host_questions": [
+        "With 42% from critics and 85% from audiences, whose score do you check before buying a ticket?",
+        "What's your \"Doomsday interview\" caption: the niche obsession you can't stop bringing up to people who didn't ask?",
+        "Can a meme sell movie tickets, or does it just sell the meme?"
+      ],
+      "angle": "We covered the critics' split on Dec 16, so lead with what's new: the record and the meme. Debate framing: do reviews still matter for a movie this big? Have each host perform the soundbite with their own caption. No spoilers.",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@charlidamelio/video/7719353249165315342",
+          "title": "Charli D'Amelio does the Doomsday interview meme",
+          "creator": "@charlidamelio",
+          "views_note": "1.4M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@joejonas/video/7718220680210271519",
+          "title": "Joe Jonas does the Doomsday interview meme",
+          "creator": "@joejonas",
+          "views_note": "1.3M views (meme.com)"
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/marvel_updat3s/status/2133706720387969040",
+          "title": "Doomsday debuts with an 85% audience score on Rotten Tomatoes",
+          "creator": "@marvel_updat3s",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Rate My Singing: The Unicorn Toothpaste Glow-Up",
+      "category": "Funny / viral",
+      "why_trending": "TikTok creators are singing along to a high-pitched audio under a pastel, glowing effect nicknamed \"unicorn toothpaste.\" It jumped to 122 creators in the last 7 days from 4 the week before (Virlo, Dec 18).",
+      "talking_points": [
+        "The trend has 57.8M total views across 164 videos, per Virlo.",
+        "The joke is in the captions: many are self-deprecating, such as \"rate my singing.\"",
+        "The biggest of our three clips, from @itsbaba83, has 8.1M views, per Virlo."
+      ],
+      "host_questions": [
+        "Why is it so much easier to post something silly when you make fun of yourself first?",
+        "\"Unicorn toothpaste\" is a perfect name. What would you call a filter that captures your look on a Monday morning?",
+        "Be honest: would you rather be rated on your singing or on your selfies?"
+      ],
+      "angle": "Quick, silly palate cleanser. Each host sings one line and the other rates it. The mini-debate: is self-deprecation the secret ingredient, or is it all about the glow?",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@itsbaba83/video/7719162879018126625",
+          "title": "Unicorn toothpaste glow effect",
+          "creator": "@itsbaba83",
+          "views_note": "8.1M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@jaquelinearagonn/video/7718587100827766046",
+          "title": "\"rate my singing\"",
+          "creator": "@jaquelinearagonn",
+          "views_note": "4.8M views (Virlo)"
+        },
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@jst_polina/video/7719614352017345814",
+          "title": "Unicorn toothpaste glow effect",
+          "creator": "@jst_polina",
+          "views_note": "2M views (Virlo)"
+        }
+      ]
+    },
+    {
+      "title": "Ho Ho Haaland: The Striker Goes Undercover as a Mall Santa",
+      "category": "Funny / viral",
+      "why_trending": "On Dec 16, Manchester City striker Erling Haaland posted a YouTube video of himself disguised as Santa at Manchester's Trafford Centre (People via Yahoo, FOGOLF). Virlo tracked it at 158K views per hour, #2 on its trending list early Dec 18.",
+      "talking_points": [
+        "Even in costume he couldn't resist a dig: when a young fan said he supported Manchester United, Haaland said they \"struggle a bit, don't they?\"",
+        "The payoff: the fan wished Haaland would join United, and then Santa took off the beard.",
+        "He has form here: in a June undercover video, he used a fake Southern accent."
+      ],
+      "host_questions": [
+        "Which athlete would make the best mall Santa, and which would blow their cover in ten seconds?",
+        "Is teasing a rival fan while dressed as Santa fair game, or an instant spot on the naughty list?",
+        "If you had to go undercover for a day, what's your disguise and what gives you away?"
+      ],
+      "angle": "Debate framing: is Haaland funnier as Santa or with the fake Southern accent? Keep the spotlight on Haaland and his act, not the kids in the video.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=qzgk2lBTUXE",
+          "title": "I Went Undercover as Santa at Manchester's Biggest Mall!",
+          "creator": "Erling Haaland",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=xld5GNGVvyc",
+          "title": "Haaland's earlier undercover video (June)",
+          "creator": "Erling Haaland",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Legends Only: Shirley MacLaine Surprises Rita Moreno",
+      "category": "Pop culture",
+      "why_trending": "On Dec 15, Shirley MacLaine, 92, made a surprise appearance at the Dance Hall of Fame ceremony in Santa Monica to honor Rita Moreno, 95 (People via Yahoo). Virlo tracked it at 148K views per hour early Dec 18.",
+      "talking_points": [
+        "The award is the Shirley MacLaine Lifetime Achievement Award, so Moreno got it from its namesake. MacLaine received the first one last year.",
+        "MacLaine praised Moreno as the first Latina to win an Oscar and one of few EGOT winners.",
+        "Moreno joked about her famously short Oscar speech."
+      ],
+      "host_questions": [
+        "If a lifetime achievement award were named after you, what would it be for?",
+        "Short and sweet or thank everyone you've ever met: what makes a great acceptance speech?",
+        "Which living legend would you most want to surprise you on stage?"
+      ],
+      "angle": "Feel-good closer: two stars in their 90s celebrating each other. End the show by having each host give an acceptance speech in ten words or fewer.",
+      "clips": [
+        {
+          "platform": "TikTok",
+          "url": "https://www.tiktok.com/@people/video/7720086929596828941",
+          "title": "Shirley MacLaine surprises Rita Moreno",
+          "creator": "@people",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
