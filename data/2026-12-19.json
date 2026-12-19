@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T12:49:49Z",
+  "note": "It's Dunesday at the box office, Netflix lands two World Cups and the EU hits TikTok with a record fine, then a verdict in the Philippines, a Bond sequel and a flying stuffed monkey.",
+  "segments": [
+    {
+      "title": "Happy Dunesday: Doomsday Breaks a Record, Dune Wins the Critics",
+      "category": "Pop culture",
+      "why_trending": "Avengers: Doomsday and Dune: Part Three both opened Friday, Dec 18, a same-day clash nicknamed \"Dunesday\" and compared with 2023's Barbenheimer. Doomsday arrived with a record $75M in Thursday previews (Variety).",
+      "talking_points": [
+        "The record: Doomsday's $75M beats the $72M preview mark set in July by Spider-Man: Brand New Day. Dune: Part Three took about $20M in previews (Collider, Forbes).",
+        "Estimate, not a final total: analyst Gitesh Pandya posted Friday that Doomsday's opening day was headed to around $180M including previews, which would be an all-time record.",
+        "Weekend projections: roughly $350M to $380M for Doomsday (Forbes) and about $85M for Dune (Deadline via Forbes). The opening-weekend record to beat is Brand New Day's $360.2M.",
+        "The scores flip the race: on Rotten Tomatoes as of Dec 18, critics have Dune at 78% and Doomsday at 42%. Audiences like both, with Dune at 91% and Doomsday at 84% (Collider)."
+      ],
+      "host_questions": [
+        "You can only see one this weekend: Doomsday or Dune, and what's your case to the friend who picked the other?",
+        "If you're doing the double feature, which one goes first, and what's your survival plan?",
+        "Is Dunesday a worthy heir to Barbenheimer, or can you not recreate that kind of moment?"
+      ],
+      "angle": "Debate framing: who really wins Dunesday, the movie with the bigger numbers or the one with the better scores? Each host takes a side. We covered Doomsday's early preview number and the meme yesterday, so lead with the head-to-head. Call the weekend figures projections, and no spoilers.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/Variety/status/2133955153006825497",
+          "title": "Avengers: Doomsday sets a new Thursday preview record with $75 million",
+          "creator": "@Variety",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/GiteshPandya/status/2134114884723859561",
+          "title": "#Dunesday box office update: opening day headed to around $180M",
+          "creator": "@GiteshPandya",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/gilbertsclips/status/2133873854233948379",
+          "title": "Dunesday double feature is in effect",
+          "creator": "@gilbertsclips",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Kickoff, Then Log In: Netflix Lands the 2030 and 2034 World Cups",
+      "category": "Pop culture",
+      "why_trending": "On Dec 17, FIFA and Netflix confirmed that Netflix has exclusive US rights, in English and Spanish, to the 2030 and 2034 men's World Cups. The deal set off a backlash over putting the tournament behind a paywall.",
+      "talking_points": [
+        "What's in the deal: all 104 matches of each tournament, on every Netflix subscription tier, with Puerto Rico included. The price isn't officially disclosed; reports range from about $3.5B to $4B.",
+        "The criticism: New York City Mayor Zohran Mamdani accused FIFA of putting \"the people's game behind a paywall,\" and a bipartisan group of lawmakers wrote to FIFA. Netflix doesn't plan to sub-license US matches to free-to-air TV (Geo).",
+        "The case for it: Netflix's Peter Rice touted \"every match, in multiple languages, in one place,\" and FIFA president Gianni Infantino called it a \"landmark agreement.\"",
+        "The free option: Netflix says it will offer free access for in-person watch parties in tens of thousands of bars and restaurants (Periskopi)."
+      ],
+      "host_questions": [
+        "Every match in one place for one subscription, or some matches free on regular TV: which is the better deal for fans?",
+        "Should some sporting events always be free to watch at home, and which ones make your list?",
+        "Does a free watch party at a bar make up for a paywall at home? Who does that work for, and who gets left out?"
+      ],
+      "angle": "Debate framing: convenience or paywall? One host argues for every match in one app, the other for the fan without a subscription. Give both cases a fair run, and treat the price as reported, not confirmed.",
+      "clips": [
+        {
+          "platform": "X",
+          "url": "https://x.com/FIFAcom/status/2133685207102603677",
+          "title": "Netflix secures exclusive US rights to the 2030 and 2034 World Cups",
+          "creator": "@FIFAcom",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/JacobsBen/status/2133685534639767780",
+          "title": "Ben Jacobs: the deal puts the World Cup behind a paywall",
+          "creator": "@JacobsBen",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=kHHSYC2gZjc",
+          "title": "Netflix wins World Cup TV rights",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Infinite Scroll, Finite Patience: The EU's Record TikTok Fine",
+      "category": "News",
+      "why_trending": "On Dec 17, the European Commission fined TikTok €1.91B (about $2B) over addictive design, the largest Digital Services Act fine so far (Al Jazeera). TikTok says it will appeal.",
+      "talking_points": [
+        "The Commission's case: TikTok failed to assess and mitigate risks from features such as infinite scroll, autoplay and personalized feeds. Executive Vice-President Henna Virkkunen said it \"functions like a slot machine that even minors can access 24/7.\"",
+        "The data it cited: users can watch more than 500 videos a day, and 15% of minors spend over four hours a day on the app (BleepingComputer).",
+        "TikTok's response: it \"strongly\" disagrees, will appeal in EU courts, and says the decision was \"based on political reasons rather than objective evidence.\"",
+        "What's ordered: turning autoplay off by default and adding screen-time breaks, among other changes (Al Jazeera), with an action plan due by the end of May 2027."
+      ],
+      "host_questions": [
+        "Whose job is it to stop the scroll: the app, the regulator, parents or the person holding the phone?",
+        "If autoplay were off by default tomorrow, would you scroll less or just turn it back on?",
+        "Where's the line between a product that's really good and one that's designed to be too hard to put down?"
+      ],
+      "angle": "Debate framing: overdue guardrails or regulatory overreach? Give the Commission and TikTok equal time, and note that the appeal is still to come. Then make it personal: hosts guess their own daily screen time and check it live.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=dtjXhhtG6Fo",
+          "title": "EU hits TikTok with record €1.9 billion fine over addictive design",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=u8tmMa-WYiQ",
+          "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/Law360/status/2133918956310184288",
+          "title": "EU fines TikTok €1.91 billion",
+          "creator": "@Law360",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Philippine Vice President Sara Duterte Convicted and Removed From Office",
+      "category": "News",
+      "why_trending": "On Dec 17, the Philippine Senate impeachment court convicted Vice President Sara Duterte on an unexplained-wealth charge, 15-4 with one abstention. She is removed from office and barred from holding public office.",
+      "talking_points": [
+        "The charge: she was convicted on Article II. The allegations included more than 817 million pesos (about $14M) in undeclared assets and income.",
+        "What it means: the ban on holding public office blocks a 2028 presidential run.",
+        "Her response: on Dec 18 she said \"I accepted the decision\" and asked supporters not to protest. She also described the case as one of a number of attacks on her since 2023 (GMA).",
+        "What's next: she said she had not yet discussed next legal steps with her lawyers (GMA)."
+      ],
+      "host_questions": [
+        "The court reached a 15-4 verdict, while Duterte accepts the decision but sees the case as part of wider attacks on her. How should people outside the country weigh those two accounts?",
+        "What are the arguments for and against barring a convicted official from ever running again, rather than leaving that choice to voters?",
+        "What will you be watching for next, from Duterte and from the 2028 presidential race?"
+      ],
+      "angle": "Straight news, no jokes. Present the court's verdict and Duterte's response with equal care, and don't speculate about her legal plans. Take a clear pause before the next segment.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=zz8szHWyciE",
+          "title": "Senate impeachment court convicts Sara Duterte in 15-4 vote, with one abstention",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/BBCBreaking/status/2133488030178501091",
+          "title": "Sara Duterte convicted by Senate and faces lifetime ban from office",
+          "creator": "@BBCBreaking",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/CNN/status/2133499996724937190",
+          "title": "Philippine Vice President Sara Duterte found guilty in impeachment trial",
+          "creator": "@CNN",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Bond Will Return: 007 First Light Gets a Sequel",
+      "category": "Tech & gaming",
+      "why_trending": "On Dec 18, IO Interactive and Amazon MGM Studios announced a sequel to 007 First Light, the James Bond origin game that launched in May 2026. There's no title, story or release date yet (GameSpot).",
+      "talking_points": [
+        "Why it's no shock: the first game has passed 5 million players and is IO's fastest-selling game.",
+        "The tease: IO says the sequel \"will expand on everything players loved about Bond's first adventure,\" and Amazon's Michelle Rothman said \"The best is yet to come.\"",
+        "More Bond to play in the meantime: a Switch 2 edition of the first game arrives March 18, 2027.",
+        "It's a busy time for 007: separately, Robert Pattinson was confirmed as the film Bond in November."
+      ],
+      "host_questions": [
+        "The first game was Bond's origin story. Where should the sequel take him?",
+        "Is announcing a sequel with no title, story or date exciting, or would you rather wait until there's something to show?",
+        "Game Bond or film Bond: which one are you more excited about right now, and why?"
+      ],
+      "angle": "Debate framing: could the games become the main way people meet James Bond, or will the films always come first? Bonus bit: each host pitches a title for the sequel in true Bond style.",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=5_tS2KsVFSE",
+          "title": "007 First Light Sequel Confirmed — That Was Fast!",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/cODD3U3-26w",
+          "title": "007 First Light Is Getting A Sequel",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "X",
+          "url": "https://x.com/IOInteractive/status/2131424649632223397",
+          "title": "IO Interactive thanks over 5 million players",
+          "creator": "@IOInteractive",
+          "views_note": ""
+        }
+      ]
+    },
+    {
+      "title": "Monkey See, Monkey Freeze: The Copy the Monkey Challenge",
+      "category": "Funny / viral",
+      "why_trending": "Groups toss a stuffed monkey in the air, and everyone has to freeze in whatever pose it lands in, set to Lou Bega's \"Mambo No. 5.\" Trend tracker NewEngen (updated Dec 18) calls it the top trend on TikTok this week.",
+      "talking_points": [
+        "The rules take five seconds: toss the monkey, see how it lands, hold the pose.",
+        "It's spreading: NewEngen says it has crossed over to Instagram, with sports teams, coaches, restaurants and families joining in.",
+        "There's a holiday edition: swap the monkey for an Elf on the Shelf."
+      ],
+      "host_questions": [
+        "Which group would you most want to see try this: your family, your coworkers or your old sports team?",
+        "What makes a challenge like this work for everyone from coaches to families?",
+        "Monkey or Elf on the Shelf: which makes for the better version, and what else should we be throwing?"
+      ],
+      "angle": "Feel-good closer: play it in the studio. Toss a stuffed toy, have every host freeze in its pose, and let the listeners picture it from the play-by-play. Mini-debate: who in the room committed the hardest?",
+      "clips": [
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/eP8S-njIPwA",
+          "title": "These People Try to Copy Every Pose of a Stuffed Monkey",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/shorts/gVnq97rRe18",
+          "title": "Whatever Pose the Monkey Lands In, You MUST Copy It!",
+          "creator": "",
+          "views_note": ""
+        },
+        {
+          "platform": "YouTube",
+          "url": "https://www.youtube.com/watch?v=3P7NVHSVEyE",
+          "title": "COPY THE MONKEY CHALLENGE",
+          "creator": "",
+          "views_note": ""
+        }
+      ]
+    }
+  ]
+}
